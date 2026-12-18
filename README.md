@@ -1,8 +1,21 @@
+## Copyright & Usage Notice
+
+© 2026 Tashfeen Ali. All Rights Reserved.
+
+IronHaven Fitness is an original software project developed by Tashfeen Ali.
+
+This repository is publicly available for portfolio viewing and professional evaluation purposes only.
+
+No permission is granted to copy, modify, redistribute, reproduce, or commercially use this software or any part of its source code without prior written permission from the copyright owner.
+
+Viewing the source code for recruitment, educational evaluation, and review purposes is permitted.
+
+For permission or enquiries, please contact the repository owner through GitHub.
+
 # IronHaven Fitness Manager
 
 A desktop app for running a gym in Pakistan: monthly memberships in **PKR**, personal training and class-pass billing, member **goal tracking (BMI and weight trend)**, payment tracking (**Cash / Easypaisa / JazzCash / Bank transfer**), **WhatsApp fee reminders**, printable invoices and a live dashboard with forecasts. Built with Python, Tkinter and SQLite, with **no third-party packages**.
 
-> A portfolio project built from scratch (originally a programming assignment at ICE, Karachi). The gym and members are fictional; change `config.py` to rename it.
 
 ## Screenshots
 
